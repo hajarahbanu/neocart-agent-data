@@ -1,0 +1,254 @@
+{
+  "metadata": {
+    "purpose": "AI Shopping Agent Demo Dataset",
+    "retrieval_strategy": "Embedding-based semantic search with cosine similarity",
+    "notes": "Dataset is decoupled from transactional ecommerce DB and optimized for intent-based retrieval"
+  },
+
+  "products": [
+
+    
+
+    {
+      "ai_id": "cotton_01",
+      "title": "Men's Pure Cotton Summer T-Shirt",
+      "image_url": "https://5.imimg.com/data5/ECOM/Default/2024/12/472600212/XI/YA/BP/1225317/download-5560144c-f3a5-4d1f-9390-f34fb9dc342d-500x500.jpg",
+      "price": 499,
+      "currency": "INR",
+      "category": "Clothing",
+      "sub_category": "T-Shirts",
+      "gender": "Men",
+      "material": "Cotton",
+      "use_case": ["Summer wear", "Daily casual", "Hot climate"],
+      "key_features": ["Breathable fabric", "Sweat absorbent", "Soft cotton"],
+      "rating": 4.3,
+      "description_for_ai": "Pure cotton men's t-shirt designed for hot and humid summer weather like Chennai. Breathable, sweat absorbent and comfortable for daily use."
+    },
+    {
+      "ai_id": "cotton_02",
+      "title": "Women's Plain Cotton T-Shirt – Blue",
+      "image_url": "https://www.beyoung.in/api/cache/catalog/products/plain_new_update_images_2_5_2022/dream_blue_womens_plain_t-shirt_base_29_07_2023_400x533.jpg",
+      "price": 599,
+      "currency": "INR",
+      "category": "Clothing",
+      "sub_category": "T-Shirts",
+      "gender": "Women",
+      "material": "Cotton",
+      "use_case": ["College wear", "Summer wear"],
+      "key_features": ["Lightweight cotton", "Comfort fit"],
+      "rating": 4.4,
+      "description_for_ai": "Lightweight cotton t-shirt for women suitable for summer heat and humidity. Ideal for Chennai weather with breathable fabric."
+    },
+    {
+      "ai_id": "cotton_03",
+      "title": "Men's Casual Cotton T-Shirt – Black",
+      "image_url": "https://tiimg.tistatic.com/fp/1/007/728/men-summer-wear-round-full-sleeve-black-white-pure-casual-cotton-t-shirt-313.jpg",
+      "price": 649,
+      "currency": "INR",
+      "category": "Clothing",
+      "sub_category": "T-Shirts",
+      "gender": "Men",
+      "material": "Cotton",
+      "use_case": ["Office casual", "Daily wear"],
+      "key_features": ["Pure cotton", "Comfort sleeves"],
+      "rating": 4.2,
+      "description_for_ai": "Pure cotton casual t-shirt for men suitable for long hours in warm climates. Breathable fabric offers comfort in summer."
+    },
+    {
+      "ai_id": "cotton_04",
+      "title": "Unisex Oversized Cotton T-Shirt – White",
+      "image_url": "https://muselot.in/cdn/shop/files/unisex-oversized-tshirt-white-woman-smiling-touching-hair-casual-look_Muselot_800x800.progressive.jpg?v=1747163226",
+      "price": 799,
+      "currency": "INR",
+      "category": "Clothing",
+      "sub_category": "T-Shirts",
+      "gender": "Unisex",
+      "material": "Cotton",
+      "use_case": ["Relaxed fit", "Summer fashion"],
+      "key_features": ["Oversized style", "Airy cotton"],
+      "rating": 4.5,
+      "description_for_ai": "Oversized cotton t-shirt with loose fit that improves airflow. Ideal for summer climates like Chennai."
+    },
+    {
+      "ai_id": "cotton_05",
+      "title": "Women's Soft Cotton Casual T-Shirt",
+      "image_url": "https://m.media-amazon.com/images/I/61siwHjjD4L._AC_UY1100_.jpg",
+      "price": 699,
+      "currency": "INR",
+      "category": "Clothing",
+      "sub_category": "T-Shirts",
+      "gender": "Women",
+      "material": "Cotton",
+      "use_case": ["Everyday wear", "Summer casual"],
+      "key_features": ["Soft fabric", "Breathable weave"],
+      "rating": 4.4,
+      "description_for_ai": "Soft cotton women's t-shirt suitable for everyday summer use. Breathable and comfortable for warm and humid weather."
+    },
+
+    
+
+    {
+      "ai_id": "ts_red_01",
+      "title": "Taylor Swift Red Era Crop Top",
+      "image_url": "https://thebanyantee.com/cdn/shop/files/Taylor-Swift-Crop-Top-Loving-Him-Was-Red.jpg?v=1750003153",
+      "price": 899,
+      "currency": "INR",
+      "category": "Clothing",
+      "sub_category": "Graphic T-Shirts",
+      "gender": "Women",
+      "use_case": ["Fan merchandise", "Concert wear"],
+      "key_features": ["Red album theme", "Crop top style"],
+      "rating": 4.6,
+      "description_for_ai": "Taylor Swift inspired crop top based on the Red era album. Designed for women fans who enjoy pop music merchandise."
+    },
+    {
+      "ai_id": "ts_red_02",
+      "title": "Taylor Swift Red Album Graphic Tee",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb_xJH0L5wM6qn9mw3oHpHgcyeA9g7OgpYK9aEA0WsAa1MSDK7gzJ18GjUzCY2YPHQ2mY&usqp=CAU",
+      "price": 1099,
+      "currency": "INR",
+      "category": "Clothing",
+      "sub_category": "Graphic T-Shirts",
+      "gender": "Women",
+      "use_case": ["Music merchandise"],
+      "key_features": ["Album artwork print"],
+      "rating": 4.5,
+      "description_for_ai": "Graphic t-shirt inspired by Taylor Swift's Red album era. Ideal for fans of pop culture and music fashion."
+    },
+    {
+      "ai_id": "ts_red_03",
+      "title": "Taylor Swift Red Era Fan T-Shirt",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjYKfLshK-yY4iBccBc0IYVqVtSlbbFyz-Tg&s",
+      "price": 999,
+      "currency": "INR",
+      "category": "Clothing",
+      "sub_category": "Graphic T-Shirts",
+      "gender": "Women",
+      "use_case": ["Fan collection"],
+      "key_features": ["Red era inspired design"],
+      "rating": 4.4,
+      "description_for_ai": "Fan t-shirt inspired by Taylor Swift's Red era visuals. Suitable for casual wear and fan collections."
+    },
+    {
+      "ai_id": "ts_red_04",
+      "title": "Taylor Swift Red Era Printed Tee",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp2E-Lvwr3mOz7F0ZT0_ta0OYCdxmJjqnR1A&s",
+      "price": 899,
+      "currency": "INR",
+      "category": "Clothing",
+      "sub_category": "Graphic T-Shirts",
+      "gender": "Women",
+      "use_case": ["Casual fan wear"],
+      "key_features": ["Printed artwork"],
+      "rating": 4.3,
+      "description_for_ai": "Casual graphic t-shirt inspired by Taylor Swift's Red album era. Designed for everyday fan wear."
+    },
+    {
+      "ai_id": "ts_red_05",
+      "title": "Taylor Swift Red Era Oversized Tee",
+      "image_url": "https://u-mercari-images.mercdn.net/photos/m35472513511_1.jpg",
+      "price": 1299,
+      "currency": "INR",
+      "category": "Clothing",
+      "sub_category": "Graphic T-Shirts",
+      "gender": "Women",
+      "use_case": ["Street style", "Fan fashion"],
+      "key_features": ["Oversized fit"],
+      "rating": 4.5,
+      "description_for_ai": "Oversized t-shirt inspired by Taylor Swift's Red era. Comfortable fit with iconic album-inspired style."
+    },
+    {
+      "ai_id": "ts_red_06",
+      "title": "Taylor Swift Red Album Tribute Tee",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz1KIc2ybY1GQkIOZhEkXdTL5YIobP1gk90g&s",
+      "price": 999,
+      "currency": "INR",
+      "category": "Clothing",
+      "sub_category": "Graphic T-Shirts",
+      "gender": "Women",
+      "use_case": ["Music tribute wear"],
+      "key_features": ["Album tribute design"],
+      "rating": 4.4,
+      "description_for_ai": "Tribute t-shirt celebrating Taylor Swift's Red era album. Designed for fans who enjoy pop culture inspired clothing."
+    },
+
+    
+
+    {
+      "ai_id": "ws_01",
+      "title": "Women's White Casual Sneakers",
+      "image_url": "https://stylestryproductionwls47sou4z.cdn.e2enetworks.net/images/products/medium/512b6d17fc0254a947f9c0b1102d43cd957f93b3.webp",
+      "price": 1599,
+      "currency": "INR",
+      "category": "Footwear",
+      "sub_category": "Sneakers",
+      "gender": "Women",
+      "color": "White",
+      "use_case": ["College wear", "Daily walking"],
+      "key_features": ["Lightweight", "Comfort sole"],
+      "rating": 4.3,
+      "description_for_ai": "White sneakers for women designed for daily college use. Lightweight and comfortable for long hours of walking."
+    },
+    {
+      "ai_id": "ws_02",
+      "title": "Women's Budget White Sneakers",
+      "image_url": "https://images.meesho.com/images/products/624387325/zqthk_512.webp?width=256",
+      "price": 999,
+      "currency": "INR",
+      "category": "Footwear",
+      "sub_category": "Sneakers",
+      "gender": "Women",
+      "color": "White",
+      "use_case": ["Budget college wear"],
+      "key_features": ["Affordable", "Daily comfort"],
+      "rating": 4.1,
+      "description_for_ai": "Affordable white sneakers under 2000 rupees suitable for college students and daily wear."
+    },
+    {
+      "ai_id": "ws_03",
+      "title": "Women's Fashion White Sneakers",
+      "image_url": "https://rukminim2.flixcart.com/image/480/640/xif0q/shoe/x/s/w/7-sneaker-for-women-fastnslow-pink-original-imah75czp3wwzxhv.jpeg?q=90",
+      "price": 1799,
+      "currency": "INR",
+      "category": "Footwear",
+      "sub_category": "Sneakers",
+      "gender": "Women",
+      "color": "White",
+      "use_case": ["College fashion", "Casual wear"],
+      "key_features": ["Trendy design"],
+      "rating": 4.2,
+      "description_for_ai": "Stylish white sneakers for women designed for college fashion and daily casual wear."
+    },
+    {
+      "ai_id": "ws_04",
+      "title": "Women's Breathable Mesh Sneakers",
+      "image_url": "https://s.alicdn.com/@sc04/kf/H25fc0cb9b31945db9ec672f3e3eea4f3n/Adit-Women-s-High-Quality-Sports-Tennis-Shoes-Fancy-Comfortable-Mesh-Air-Cushion-Lightweight-Autumn-Season-Synthetic-Monk-Strap.jpg_300x300.jpg",
+      "price": 1899,
+      "currency": "INR",
+      "category": "Footwear",
+      "sub_category": "Sneakers",
+      "gender": "Women",
+      "color": "White",
+      "use_case": ["Walking", "College wear"],
+      "key_features": ["Mesh upper", "Cushioned sole"],
+      "rating": 4.4,
+      "description_for_ai": "Breathable white sneakers with mesh upper. Comfortable for daily walking and college use."
+    },
+    {
+      "ai_id": "ws_05",
+      "title": "Women's Response Runner Style Sneakers",
+      "image_url": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/11a4fcafb0a248b8961b470550d34392_9366/response-runner-shoes.jpg",
+      "price": 1999,
+      "currency": "INR",
+      "category": "Footwear",
+      "sub_category": "Sneakers",
+      "gender": "Women",
+      "color": "White",
+      "use_case": ["College wear", "Daily running"],
+      "key_features": ["Light cushioning", "Sporty design"],
+      "rating": 4.5,
+      "description_for_ai": "White runner-style sneakers suitable for women college students. Comfortable for daily use and light running."
+    }
+
+  ]
+}
