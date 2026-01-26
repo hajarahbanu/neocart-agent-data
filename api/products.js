@@ -1,4 +1,4 @@
-import products from '../../products-data.json';
+import products from '../products-data.json';
 
 export default function handler(req, res) {
   res.status(200).json(products);
